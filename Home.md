@@ -13,4 +13,4 @@
 
 ## mayarobin-cc-pr
 
-- [stage1](https://console.stage1.bluemix.net/devops/setup/deploy/?repository=https%3A//github.com/jt-nti/blockchain-toolchain&branch=mayarobin-cc-pr&env_id=ibm%3Ays1%3Aus-south&deploy-region=ibm%3Ays1%3Aus-south)
+- [stage1](https://console.stage1.bluemix.net/devops/setup/deploy/?repository=https%3A//github.com/mayarobin/blockchain-toolchain&branch=platformRouter&env_id=ibm%3Ays1%3Aus-south&deploy-region=ibm%3Ays1%3Aus-south)
