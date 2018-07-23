@@ -9,6 +9,8 @@
 
 ## custom-docker
 
+- [prod](https://console.bluemix.net/devops/setup/deploy/?repository=https%3A//github.com/jt-nti/blockchain-toolchain&branch=custom-docker&env_id=ibm%3Ays1%3Aus-south&deploy-region=ibm%3Ays1%3Aus-south&sampleRepo=https%3A//github.com/IBM-Blockchain/vehicle-manufacture)
+
 - [stage1](https://console.stage1.bluemix.net/devops/setup/deploy/?repository=https%3A//github.com/jt-nti/blockchain-toolchain&branch=custom-docker&env_id=ibm%3Ays1%3Aus-south&deploy-region=ibm%3Ays1%3Aus-south&sampleRepo=https%3A//github.com/IBM-Blockchain/vehicle-manufacture)
 
 ## platformRouter
