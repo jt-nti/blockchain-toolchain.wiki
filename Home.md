@@ -27,6 +27,4 @@
 
 ## 33-unused-fields
 
-- [prod](https://console.bluemix.net/devops/setup/deploy/?repository=https%3A//github.com/jt-nti/blockchain-toolchain&branch=33-unused-fields&env_id=ibm%3Ays1%3Aus-south&deploy-region=ibm%3Ays1%3Aus-south)
-
-- [stage1](https://console.stage1.bluemix.net/devops/setup/deploy/?repository=https%3A//github.com/jt-nti/blockchain-toolchain&branch=33-unused-fields&env_id=ibm%3Ays1%3Aus-south&deploy-region=ibm%3Ays1%3Aus-south)
+- [prod](https://console.bluemix.net/devops/setup/deploy/?repository=https%3A//github.com/jt-nti/blockchain-toolchain&branch=33-unused-fields&env_id=ibm%3Ays1%3Aus-south&deploy-region=ibm%3Ays1%3Aus-south&bootstrapRepo=https%3A//github.com/IBM-Blockchain-Starter-Kit/chaincode-bootstrap&platform=go)
